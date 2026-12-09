@@ -13,3 +13,5 @@ Página del ensayo multilocalidad (MLT), protegida con contraseña. Pestañas: P
 3. Reemplazar `index.html` y hacer commit. Nunca subir la versión sin cifrar: quedaría en el historial.
 
 Corte de datos: 8 de diciembre de 2026. Responsable: Monitoreo y Evaluación, Plan Nescafé.
+
+
